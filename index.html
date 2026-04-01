@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-image"></div>
+    
+    <div class="container">
+        <main class="weather-dashboard" role="main">
+            <header>
+                <h1>Weather Dashboard</h1>
+            </header>
+
+            <section class="input-section" aria-labelledby="search-heading">
+                <h2 id="search-heading" class="sr-only">Search for weather</h2>
+                <label for="city-input" class="sr-only">Enter city name</label>
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name"
+                    aria-describedby="search-help"
+                    autocomplete="off"
+                />
+                <button
+                    id="get-weather-btn"
+                    type="button"
+                    aria-label="Get weather for entered city"
+                >
+                    Search
+                </button>
+            </section>
+
+            <section id="weather-info" aria-live="polite" aria-atomic="true" class="weather-info-section">
+                <!-- Current weather information will be displayed here -->
+            </section>
+
+            <section id="forecast-section" class="forecast-container" aria-labelledby="forecast-heading">
+                <h2 id="forecast-heading">7-Day Forecast</h2>
+                <div id="forecast-list" class="forecast-list">
+                    <!-- Forecast cards will be displayed here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
